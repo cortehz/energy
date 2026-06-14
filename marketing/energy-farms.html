@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Energy Farms — Energy Nigeria Limited</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              dark: '#241813',
+              cream: '#F3EDE1',
+              sage: '#8A9A6B',
+              'sage-dark': '#6B7A50',
+              'sage-darker': '#3D4A2E',
+              terra: '#C2703D',
+              ochre: '#D99A52',
+              tan: '#C4B9A8',
+              'tan-dark': '#9A8F7C',
+              'tan-darker': '#7A6F5A',
+              'brown-light': '#D4C4AA',
+              'brown-mid': '#6B5D4E',
+              'brown-dark': '#3A2A1E',
+              'brown-footer': '#7A6B5A',
+              'stroke-ochre': '#B08A5A',
+              'surface-dark': '#2E1E16',
+              'surface-darker': '#1E140E',
+            },
+            fontFamily: {
+              spectral: ['Spectral', 'Georgia', 'serif'],
+              mono: ['IBM Plex Mono', 'monospace'],
+              sans: ['Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: #241813;
+      }
+      ::selection {
+        background: #8a9a6b;
+        color: #241813;
+      }
+      #nav-toggle {
+        display: none;
+      }
+      #nav-toggle:checked ~ .nav-menu {
+        max-height: 400px;
+        opacity: 1;
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+      #nav-toggle:checked ~ .hamburger span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+      #nav-toggle:checked ~ .hamburger span:nth-child(2) {
+        opacity: 0;
+      }
+      #nav-toggle:checked ~ .hamburger span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+    </style>
+  </head>
+  <body class="bg-dark text-cream font-sans antialiased overflow-x-hidden">
+    <!-- ===================== NAV ===================== -->
+    <nav
+      class="sticky top-0 z-50 bg-dark/80 backdrop-blur-md border-b border-cream/10"
+    >
+      <div
+        class="max-w-[1240px] mx-auto px-5 md:px-10 py-[18px] flex items-center justify-between relative"
+      >
+        <a
+          href="index.html"
+          class="flex items-center gap-[13px] no-underline text-inherit"
+        >
+          <svg
+            width="34"
+            height="34"
+            viewBox="0 0 64 64"
+            fill="none"
+            class="shrink-0"
+          >
+            <circle
+              cx="32"
+              cy="15"
+              r="8.5"
+              stroke="#8A9A6B"
+              stroke-width="2.4"
+            ></circle>
+            <path
+              d="M32 30 V53"
+              stroke="#8A9A6B"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            ></path>
+            <path
+              d="M32 41 C 22 41 17 33 16 28 C 26 28 31 35 32 41 Z"
+              fill="#D99A52"
+            ></path>
+            <path
+              d="M32 47 C 42 47 47 39 48 34 C 38 34 33 41 32 47 Z"
+              fill="#8A9A6B"
+            ></path>
+          </svg>
+          <span
+            class="font-spectral font-normal text-2xl tracking-tight whitespace-nowrap"
+            >Energy <span class="text-sage">Farms</span></span
+          >
+        </a>
+        <!-- Desktop nav -->
+        <div class="hidden md:flex items-center gap-[34px]">
+          <a
+            href="#overview"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline hover:text-cream transition-colors"
+            >Overview</a
+          >
+          <a
+            href="#grow"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline hover:text-cream transition-colors"
+            >What we grow</a
+          >
+          <a
+            href="#approach"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline hover:text-cream transition-colors"
+            >Approach</a
+          >
+          <a
+            href="#contact"
+            class="font-mono text-xs tracking-[0.1em] uppercase text-dark no-underline bg-sage hover:bg-[#9AAA7B] px-5 py-[11px] rounded-sm whitespace-nowrap transition-colors"
+            >Partner with us</a
+          >
+        </div>
+        <!-- Mobile hamburger -->
+        <input type="checkbox" id="nav-toggle" class="hidden" />
+        <label
+          for="nav-toggle"
+          class="hamburger md:hidden flex flex-col gap-[5px] cursor-pointer z-50"
+        >
+          <span
+            class="block w-6 h-[2px] bg-cream transition-transform duration-300"
+          ></span>
+          <span
+            class="block w-6 h-[2px] bg-cream transition-opacity duration-300"
+          ></span>
+          <span
+            class="block w-6 h-[2px] bg-cream transition-transform duration-300"
+          ></span>
+        </label>
+        <!-- Mobile menu -->
+        <div
+          class="nav-menu md:hidden absolute top-full left-0 right-0 bg-dark/95 backdrop-blur-md border-b border-cream/10 flex flex-col items-center gap-6 max-h-0 opacity-0 overflow-hidden transition-all duration-300"
+        >
+          <a
+            href="#overview"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline"
+            onclick="document.getElementById('nav-toggle').checked = false"
+            >Overview</a
+          >
+          <a
+            href="#grow"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline"
+            onclick="document.getElementById('nav-toggle').checked = false"
+            >What we grow</a
+          >
+          <a
+            href="#approach"
+            class="font-mono text-xs tracking-[0.12em] uppercase text-tan no-underline"
+            onclick="document.getElementById('nav-toggle').checked = false"
+            >Approach</a
+          >
+          <a
+            href="#contact"
+            class="font-mono text-xs tracking-[0.1em] uppercase text-dark no-underline bg-sage px-5 py-[11px] rounded-sm"
+            onclick="document.getElementById('nav-toggle').checked = false"
+            >Partner with us</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <header
+      class="relative max-w-[1240px] mx-auto px-5 md:px-10 pt-12 md:pt-20"
+    >
+      <a
+        href="index.html"
+        class="font-mono text-xs tracking-[0.12em] uppercase text-tan-dark no-underline hover:text-sage transition-colors"
+        >← Energy Nigeria Limited</a
+      >
+      <div class="flex items-center gap-4 mt-[30px]">
+        <span class="font-mono text-xs tracking-[0.2em] uppercase text-sage"
+          >Division 01</span
+        >
+        <span class="w-[30px] h-px bg-sage/50"></span>
+        <span class="font-mono text-xs tracking-[0.2em] uppercase text-tan-dark"
+          >Agriculture</span
+        >
+      </div>
+      <h1
+        class="font-spectral font-light text-[clamp(46px,8vw,112px)] leading-[0.98] tracking-tight mt-[22px] max-w-[1000px]"
+      >
+        Farming for the <span class="italic text-sage">long</span> harvest.
+      </h1>
+      <div
+        class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mt-[38px]"
+      >
+        <p
+          class="font-spectral font-light text-[clamp(19px,2vw,24px)] leading-relaxed max-w-[580px] m-0 text-brown-light"
+        >
+          Productive agriculture across livestock and high-value crops — farmed
+          responsibly, processed with care, and built for both Nigerian markets
+          and export.
+        </p>
+        <a
+          href="#grow"
+          class="font-mono text-xs tracking-[0.1em] uppercase text-dark no-underline bg-cream hover:bg-white px-[26px] py-[15px] rounded-sm shrink-0 transition-colors"
+          >See what we grow</a
+        >
+      </div>
+
+      <!-- Hero image placeholder -->
+      <div
+        class="mt-10 md:mt-[52px] h-[clamp(220px,46vw,580px)] rounded overflow-hidden relative flex items-end p-5 md:p-7"
+        style="
+          background: repeating-linear-gradient(
+            135deg,
+            #2e1e16,
+            #2e1e16 14px,
+            #1e140e 14px,
+            #1e140e 28px
+          );
+        "
+      >
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-dark/50"
+        ></div>
+        <span
+          class="relative font-mono text-xs tracking-[0.12em] text-stroke-ochre"
+          >[ HERO — CATTLE GRAZING / CASHEW ORCHARD AT GOLDEN HOUR · WIDE ·
+          2000×900 ]</span
+        >
+      </div>
+    </header>
+
+    <!-- ===================== OVERVIEW ===================== -->
+    <section id="overview" class="bg-cream text-dark mt-16 md:mt-24">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-10 py-16 md:py-[104px]">
+        <div
+          class="grid grid-cols-1 md:grid-cols-[0.85fr_1.15fr] gap-8 md:gap-14 items-start"
+        >
+          <div>
+            <span
+              class="font-mono text-xs tracking-[0.2em] uppercase text-sage-dark"
+              >Overview</span
+            >
+            <h2
+              class="font-spectral font-light text-[clamp(30px,3.6vw,46px)] leading-[1.08] tracking-tight mt-5"
+            >
+              From soil and stock to finished goods.
+            </h2>
+          </div>
+          <div>
+            <p
+              class="font-spectral font-normal text-[clamp(20px,2.1vw,26px)] leading-relaxed m-0 text-brown-dark"
+            >
+              Energy Farms operates integrated agricultural ventures — raising
+              livestock, cultivating tree and root crops, and breeding working
+              and companion dogs. We invest in the full chain, from the land
+              itself through processing, so that more value stays close to where
+              it is grown.
+            </p>
+            <p
+              class="font-sans text-base leading-[1.7] mt-[26px] text-brown-mid max-w-[560px]"
+            >
+              Each line is run by people who know it intimately, held to
+              standards we are willing to put our name behind — for the families
+              we feed and the partners we supply.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT WE GROW ===================== -->
+    <section
+      id="grow"
+      class="max-w-[1240px] mx-auto px-5 md:px-10 pt-16 md:pt-[104px] pb-10"
+    >
+      <div class="border-b border-cream/[0.14] pb-7">
+        <span class="font-mono text-xs tracking-[0.2em] uppercase text-sage"
+          >What we grow & raise</span
+        >
+        <h2
+          class="font-spectral font-light text-[clamp(34px,4.4vw,58px)] leading-none tracking-tight mt-[18px]"
+        >
+          Four lines, one standard.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-7 mt-12">
+        <!-- Livestock -->
+        <div>
+          <div
+            class="h-[250px] md:h-[300px] rounded overflow-hidden relative flex items-end p-[22px]"
+            style="
+              background: repeating-linear-gradient(
+                135deg,
+                #2e1e16,
+                #2e1e16 14px,
+                #1e140e 14px,
+                #1e140e 28px
+              );
+            "
+          >
+            <span
+              class="font-mono text-[11px] tracking-[0.1em] text-stroke-ochre"
+              >[ LIVESTOCK — CATTLE / GOATS · 1000×700 ]</span
+            >
+          </div>
+          <div class="flex items-baseline gap-[14px] mt-[22px]">
+            <span class="font-mono text-xs text-sage">01</span>
+            <h3 class="font-spectral font-normal text-[30px] leading-none m-0">
+              Livestock
+            </h3>
+          </div>
+          <p
+            class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan max-w-[480px]"
+          >
+            Cattle, small ruminants and poultry raised on managed pasture and
+            feed — supplying meat and protein to local markets with welfare and
+            traceability built in.
+          </p>
+        </div>
+
+        <!-- Cashew & Nuts -->
+        <div>
+          <div
+            class="h-[250px] md:h-[300px] rounded overflow-hidden relative flex items-end p-[22px]"
+            style="
+              background: repeating-linear-gradient(
+                135deg,
+                #2e1e16,
+                #2e1e16 14px,
+                #1e140e 14px,
+                #1e140e 28px
+              );
+            "
+          >
+            <span
+              class="font-mono text-[11px] tracking-[0.1em] text-stroke-ochre"
+              >[ CASHEW & NUTS — ORCHARD / RAW NUTS · 1000×700 ]</span
+            >
+          </div>
+          <div class="flex items-baseline gap-[14px] mt-[22px]">
+            <span class="font-mono text-xs text-sage">02</span>
+            <h3 class="font-spectral font-normal text-[30px] leading-none m-0">
+              Cashew & Nuts
+            </h3>
+          </div>
+          <p
+            class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan max-w-[480px]"
+          >
+            Cashew orchards and tree-nut cultivation, with processing that turns
+            raw harvest into graded, export-ready kernels — one of Nigeria's
+            strongest agricultural exports.
+          </p>
+        </div>
+
+        <!-- Ginger -->
+        <div>
+          <div
+            class="h-[250px] md:h-[300px] rounded overflow-hidden relative flex items-end p-[22px]"
+            style="
+              background: repeating-linear-gradient(
+                135deg,
+                #2e1e16,
+                #2e1e16 14px,
+                #1e140e 14px,
+                #1e140e 28px
+              );
+            "
+          >
+            <span
+              class="font-mono text-[11px] tracking-[0.1em] text-stroke-ochre"
+              >[ GINGER — HARVEST / DRIED ROOT · 1000×700 ]</span
+            >
+          </div>
+          <div class="flex items-baseline gap-[14px] mt-[22px]">
+            <span class="font-mono text-xs text-sage">03</span>
+            <h3 class="font-spectral font-normal text-[30px] leading-none m-0">
+              Ginger
+            </h3>
+          </div>
+          <p
+            class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan max-w-[480px]"
+          >
+            High-grade ginger grown, cleaned and dried for spice and
+            food-ingredient markets — a crop where Nigerian origin commands real
+            demand worldwide.
+          </p>
+        </div>
+
+        <!-- Canine Breeding -->
+        <div>
+          <div
+            class="h-[250px] md:h-[300px] rounded overflow-hidden relative flex items-end p-[22px]"
+            style="
+              background: repeating-linear-gradient(
+                135deg,
+                #2e1e16,
+                #2e1e16 14px,
+                #1e140e 14px,
+                #1e140e 28px
+              );
+            "
+          >
+            <span
+              class="font-mono text-[11px] tracking-[0.1em] text-stroke-ochre"
+              >[ CANINE — WORKING & GUARD DOGS · 1000×700 ]</span
+            >
+          </div>
+          <div class="flex items-baseline gap-[14px] mt-[22px]">
+            <span class="font-mono text-xs text-sage">04</span>
+            <h3 class="font-spectral font-normal text-[30px] leading-none m-0">
+              Canine Breeding
+            </h3>
+          </div>
+          <p
+            class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan max-w-[480px]"
+          >
+            Ethical breeding of working, guard and companion dogs —
+            health-tested bloodlines, raised and socialised with care for
+            security, farm and family roles.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== APPROACH ===================== -->
+    <section id="approach" class="border-t border-cream/[0.12] mt-16">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-10 py-16 md:py-[104px]">
+        <div class="max-w-[680px]">
+          <span class="font-mono text-xs tracking-[0.2em] uppercase text-sage"
+            >How we farm</span
+          >
+          <h2
+            class="font-spectral font-light text-[clamp(32px,4.2vw,54px)] leading-[1.04] tracking-tight mt-[18px]"
+          >
+            Grown well. Processed close. Sold far.
+          </h2>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-px bg-cream/[0.12] border border-cream/[0.12] mt-10 md:mt-14"
+        >
+          <div class="bg-dark px-6 md:px-[34px] py-8 md:py-10">
+            <span class="font-mono text-xs tracking-[0.16em] text-sage"
+              >01</span
+            >
+            <h3
+              class="font-spectral font-normal text-[26px] leading-[1.1] mt-[18px]"
+            >
+              Responsible husbandry
+            </h3>
+            <p
+              class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan"
+            >
+              Animal welfare, soil health and water are managed for the long
+              term, not the next season.
+            </p>
+          </div>
+          <div class="bg-dark px-6 md:px-[34px] py-8 md:py-10">
+            <span class="font-mono text-xs tracking-[0.16em] text-sage"
+              >02</span
+            >
+            <h3
+              class="font-spectral font-normal text-[26px] leading-[1.1] mt-[18px]"
+            >
+              Value-added processing
+            </h3>
+            <p
+              class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan"
+            >
+              We process near the source — grading, drying and packing — so more
+              of the value stays in Nigeria.
+            </p>
+          </div>
+          <div class="bg-dark px-6 md:px-[34px] py-8 md:py-10">
+            <span class="font-mono text-xs tracking-[0.16em] text-sage"
+              >03</span
+            >
+            <h3
+              class="font-spectral font-normal text-[26px] leading-[1.1] mt-[18px]"
+            >
+              Markets & export
+            </h3>
+            <p
+              class="font-sans text-[15.5px] leading-[1.65] mt-[14px] text-tan"
+            >
+              Reliable supply to local buyers and export partners, with
+              traceability from field to shipment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section id="contact" class="bg-sage text-dark">
+      <div class="max-w-[1240px] mx-auto px-5 md:px-10 py-16 md:py-[100px]">
+        <div
+          class="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-10 md:gap-14 items-end"
+        >
+          <div>
+            <span
+              class="font-mono text-xs tracking-[0.2em] uppercase text-sage-darker"
+              >Off-take · Supply · Invest</span
+            >
+            <h2
+              class="font-spectral font-light text-[clamp(36px,5.4vw,72px)] leading-[0.98] tracking-tight mt-[18px]"
+            >
+              Let's grow<br />something together.
+            </h2>
+            <p
+              class="font-spectral font-normal text-xl leading-relaxed max-w-[520px] mt-[26px] text-[#2E3A1E]"
+            >
+              Looking to source produce, supply inputs, or invest in Nigerian
+              agriculture? We'd like to talk.
+            </p>
+            <a
+              href="mailto:farms@energynigeria.com"
+              class="inline-block mt-8 font-mono text-[13px] tracking-[0.1em] uppercase text-cream bg-dark hover:bg-black no-underline px-8 py-[17px] rounded-sm transition-colors"
+              >Contact Energy Farms →</a
+            >
+          </div>
+          <div class="border-t border-dark/25">
+            <div class="py-[22px] border-b border-dark/20">
+              <div
+                class="font-mono text-[11px] tracking-[0.16em] uppercase text-sage-darker"
+              >
+                Email
+              </div>
+              <div
+                class="font-spectral font-normal text-lg md:text-[22px] mt-[6px]"
+              >
+                farms@energynigeria.com
+              </div>
+            </div>
+            <div class="py-[22px] border-b border-dark/20">
+              <div
+                class="font-mono text-[11px] tracking-[0.16em] uppercase text-sage-darker"
+              >
+                Phone
+              </div>
+              <div
+                class="font-spectral font-normal text-lg md:text-[22px] mt-[6px]"
+              >
+                +234 — placeholder
+              </div>
+            </div>
+            <div class="py-[22px]">
+              <div
+                class="font-mono text-[11px] tracking-[0.16em] uppercase text-sage-darker"
+              >
+                Operations
+              </div>
+              <div
+                class="font-spectral font-normal text-lg md:text-[22px] mt-[6px]"
+              >
+                Nigeria · placeholder
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-dark border-t border-cream/10">
+      <div
+        class="max-w-[1240px] mx-auto px-5 md:px-10 pt-12 md:pt-[72px] pb-10"
+      >
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr] gap-10"
+        >
+          <div>
+            <a
+              href="index.html"
+              class="flex items-center gap-[13px] no-underline text-inherit"
+            >
+              <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+                <circle
+                  cx="32"
+                  cy="15"
+                  r="8.5"
+                  stroke="#c2703d"
+                  stroke-width="2.4"
+                ></circle>
+                <path
+                  d="M32 30 V53"
+                  stroke="#c2703d"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                ></path>
+                <path
+                  d="M32 41 C 22 41 17 33 16 28 C 26 28 31 35 32 41 Z"
+                  fill="#d99a52"
+                ></path>
+                <path
+                  d="M32 47 C 42 47 47 39 48 34 C 38 34 33 41 32 47 Z"
+                  fill="#c2703d"
+                ></path>
+              </svg>
+              <span class="font-spectral font-normal text-2xl">Energy</span>
+            </a>
+            <p
+              class="font-spectral font-light text-base leading-[1.55] mt-5 max-w-[300px] text-tan-dark"
+            >
+              A diversified Nigerian company since 1968 — rooted in the land,
+              built for generations.
+            </p>
+          </div>
+          <div>
+            <div
+              class="font-mono text-[11px] tracking-[0.16em] uppercase text-tan-darker"
+            >
+              Divisions
+            </div>
+            <div class="flex flex-col gap-3 mt-[18px]">
+              <a
+                href="energy-farms.html"
+                class="font-spectral text-lg text-sage no-underline hover:text-[#9AAA7B] transition-colors"
+                >Energy Farms</a
+              >
+              <a
+                href="energy-real-estate.html"
+                class="font-spectral text-lg text-brown-light no-underline hover:text-terra transition-colors"
+                >Energy Real Estate</a
+              >
+            </div>
+          </div>
+          <div>
+            <div
+              class="font-mono text-[11px] tracking-[0.16em] uppercase text-tan-darker"
+            >
+              Company
+            </div>
+            <div class="flex flex-col gap-3 mt-[18px]">
+              <a
+                href="index.html#about"
+                class="font-spectral text-lg text-brown-light no-underline hover:text-ochre transition-colors"
+                >About</a
+              >
+              <a
+                href="index.html#contact"
+                class="font-spectral text-lg text-brown-light no-underline hover:text-ochre transition-colors"
+                >Contact</a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col sm:flex-row justify-between flex-wrap gap-[14px] mt-12 md:mt-16 pt-[26px] border-t border-cream/10"
+        >
+          <span
+            class="font-mono text-[11px] tracking-[0.12em] text-brown-footer"
+            >© 2026 Energy Nigeria Limited</span
+          >
+          <span
+            class="font-mono text-[11px] tracking-[0.12em] text-brown-footer"
+            >Energy Farms · placeholder content</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
