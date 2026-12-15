@@ -19,7 +19,7 @@ A static site with no build step. Open `index.html` in a browser or serve the fo
 - `assets/js/site.js`: shared header and footer, added to every page.
 - `assets/js/energy-center-3d.js`: the Energy Center 3D massing model (three.js, vendored in `assets/vendor/three`, MIT licence). The layout follows the founders' hand sketch and is not to scale.
 - `assets/brand/`: logo marks (group, real estate, sports, one-colour) and the wordmark lock-up.
-- `assets/media/villa-reference.mp4`: royalty-free reference footage, used only as a labelled style reference, never as an Energy project.
+- `assets/media/villa-reference.mp4`: royalty-free reference footage, used as the full-screen home hero and on the High Level page, captioned "What the idea looks like".
 - `assets/media/energy-center-model.jpg`: a still of the 3D model.
 
 ## Before sharing outside the team
