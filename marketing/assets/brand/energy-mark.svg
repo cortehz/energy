@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none">
+  <title>Energy — sprout &amp; sun mark (Terracotta Earth)</title>
+  <circle cx="32" cy="15" r="8.5" stroke="#c2703d" stroke-width="2.4"></circle>
+  <path d="M32 30 V53" stroke="#c2703d" stroke-width="2.4" stroke-linecap="round"></path>
+  <path d="M32 41 C 22 41 17 33 16 28 C 26 28 31 35 32 41 Z" fill="#d99a52"></path>
+  <path d="M32 47 C 42 47 47 39 48 34 C 38 34 33 41 32 47 Z" fill="#c2703d"></path>
+</svg>

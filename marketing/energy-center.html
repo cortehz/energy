@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Energy Center · Energy Sports</title>
+    <meta name="description" content="Energy Center: a planned campus in Apo, Abuja, with an arena, a basketball academy and an art centre. Explore the 3D site model.">
+    <meta property="og:title" content="Energy Center · Energy Sports">
+    <meta property="og:description" content="Energy Center: a planned campus in Apo, Abuja, with an arena, a basketball academy and an art centre. Explore the 3D site model.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#1e2b4f">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Spectral:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
+  </head>
+  <body data-page="projects">
+    <div id="site-header"></div>
+    <main>
+
+    <header class="page-hero">
+      <div class="wrap">
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="status planned">Planned · concept stage</span><span class="chip">Energy Sports</span><span class="chip">Built by Energy Real Estate</span><span class="chip">Apo, Abuja</span></div>
+        <h1>Energy Center</h1>
+        <p class="lead">An arena, an academy and an art centre on one campus. A home for the game and for the culture around it.</p>
+      </div>
+    </header>
+
+    <section id="model" style="padding-top:56px">
+      <div class="wrap">
+        <div class="viewer" id="viewer">
+          <div class="viewer-fallback" id="viewer-fallback">Loading the 3D site model…</div>
+          <div class="viewer-ui">
+            <span class="tag tag-light">3D site model · drag to turn, scroll to zoom</span>
+            <span style="display:flex;gap:8px">
+              <button class="btn" type="button" id="btn-labels" aria-pressed="true">Labels</button>
+              <button class="btn" type="button" id="btn-spin" aria-pressed="true">Auto-turn</button>
+              <button class="btn" type="button" id="btn-reset">Reset view</button>
+            </span>
+          </div>
+          <div class="media-label"><span class="tag">Indicative massing from the founders' sketch · not to scale · not an architectural design</span></div>
+        </div>
+        <div class="legend">
+          <span><i style="background:#f4f1ea"></i>Buildings</span>
+          <span><i style="background:#c2703d"></i>Arena</span>
+          <span><i style="background:#4d5560"></i>Roads and parking</span>
+          <span><i style="background:#5aa9d6"></i>Pool</span>
+          <span><i style="background:#7fa05a"></i>Garden and landscaping</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-sand">
+      <div class="wrap grid-2" style="align-items:start">
+        <div>
+          <span class="eyebrow">On the campus</span>
+          <h2 class="mt-1">Sport and culture, <span class="serif">side by side.</span></h2>
+          <p class="muted mt-2">The layout follows the founders' first site sketch. An architect will develop it into a full design.</p>
+        </div>
+        <dl class="facts"><div><dt>Arena</dt><dd style="font-weight:500">Games, tournaments, concerts and events, at the front of the site by the main entrance.</dd></div><div><dt>Academy</dt><dd style="font-weight:500">A gym and offices for coaching and training, with parking alongside.</dd></div><div><dt>Athletes' housing</dt><dd style="font-weight:500">Rooms for academy players, next to the pool.</dd></div><div><dt>Art centre</dt><dd style="font-weight:500">A lobby and gallery, a music studio upstairs and a production set, opening onto a garden.</dd></div><div><dt>Arrival</dt><dd style="font-weight:500">A roundabout with an art piece, landscaped verges and parking on both sides of the arena.</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="band-dark">
+      <div class="wrap grid-2">
+        <div>
+          <span class="eyebrow">Partner with us</span>
+          <h2 class="mt-1">Build the next chapter <span class="serif">with us.</span></h2>
+        </div>
+        <div>
+          <p class="lead">We are speaking with a small number of partners about our Abuja projects. Ask for the project pack and we will be in touch personally.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="partner.html">Request the project pack</a><a class="btn btn-light" href="partner.html#contact">Contact us</a></div>
+        </div>
+      </div>
+    </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="assets/js/site.js"></script>
+    <script type="importmap">{"imports": {"three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/"}}</script>
+    <script type="module" src="assets/js/energy-center-3d.js"></script>
+  </body>
+</html>
