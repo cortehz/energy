@@ -391,3 +391,12 @@ p { margin: 0; }
 .note p.note-head, .note p.sign { font-family: var(--font-label); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--quiet-on-bone); line-height: 1.5; }
 .index-row .thumb { width: 100%; }
 @media (max-width: 760px) { .plates { align-items: start; } }
+
+/* Team */
+.team { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 28px; border-top: 1px solid var(--line-on-dark); padding-top: 32px; }
+.member { margin: 0; min-width: 0; }
+.member .portrait { aspect-ratio: 4 / 5; background: var(--ink-raised); border: 1px solid var(--line-on-dark); display: grid; place-items: center; }
+.member .portrait img { width: 34%; opacity: .35; }
+.member h3 { margin-top: 18px; font-family: var(--font-display); font-weight: 400; font-size: 24px; line-height: 1.2; }
+.member .role { margin-top: 6px; font-family: var(--font-label); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.member p:last-child { margin-top: 10px; font-size: 15px; line-height: 1.6; color: var(--quiet-on-dark); }

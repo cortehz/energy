@@ -26,4 +26,4 @@ A static site with no build step, on the Claude Design system "Direction 03 Char
 
 ## Before sharing outside the team
 
-The only open item marked in the HTML is the phone number and street address (search for `TODO` in `farms.html` and `partner.html`). Confirm the `hello@energynigeria.com` and `farms@energynigeria.com` addresses and the domain.
+Open items: the phone number and street address (search for `TODO`), and the team names, roles and photos on the home and About pages, which are placeholders (search for `PLACEHOLDER`). Confirm the `hello@energynigeria.com` and `farms@energynigeria.com` addresses and the domain.
