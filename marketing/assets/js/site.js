@@ -53,7 +53,7 @@
     foot.outerHTML =
       '<footer class="footer"><div class="wrap"><div class="footer-grid">' +
       '<div><a class="brand" href="index.html">' + mark('#d4a24a') + '<span class="brand-name">Energy</span></a>' +
-      '<p class="footer-about">A diversified Nigerian company since 1968 — rooted in the land, built for generations.</p></div>' +
+      '<p class="footer-about">Farming in Nigeria since 1968. Building homes and sport in Abuja.</p></div>' +
       '<div><h4>Divisions</h4><ul>' + a('real-estate.html', 'Energy Real Estate', 'real-estate') + a('farms.html', 'Energy Farms', 'farms') + a('sports.html', 'Energy Sports', 'sports') + '</ul></div>' +
       '<div><h4>Projects</h4><ul>' + a('hoop-village.html', 'Hoop Village', 'hoop') + a('energy-center.html', 'Energy Center', 'center') + a('high-level.html', 'High Level', 'high') + '</ul></div>' +
       '<div><h4>Company</h4><ul>' + a('about.html', 'About', 'about') + a('partner.html', 'Partner with us', 'partner') + a('partner.html#contact', 'Contact', '') + '</ul></div>' +
