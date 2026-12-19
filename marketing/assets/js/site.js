@@ -58,7 +58,7 @@
       '<div><h4>Projects</h4><ul>' + a('hoop-village.html', 'Hoop Village', 'hoop') + a('energy-center.html', 'Energy Center', 'center') + a('high-level.html', 'High Level', 'high') + '</ul></div>' +
       '<div><h4>Company</h4><ul>' + a('about.html', 'About', 'about') + a('partner.html', 'Partner with us', 'partner') + a('partner.html#contact', 'Contact', '') + '</ul></div>' +
       '</div><div class="footer-base"><span>© ' + new Date().getFullYear() + ' Energy Nigeria Limited · Abuja</span>' +
-      '<span>Renders and models show planned projects</span></div></div></footer>';
+      '<span>Real estate · Farms · Sports</span></div></div></footer>';
   }
 
   // Rising suns: lift into place when scrolled into view.

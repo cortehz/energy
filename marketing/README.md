@@ -25,4 +25,4 @@ A static site with no build step, on the Claude Design system "Direction 03 Char
 
 ## Before sharing outside the team
 
-Search for `TODO` in the HTML. Still needed: leadership team, CAC registration number, office address and phone, real farm photos and figures, Hoop Village unit mix, High Level scope, and professional concept renders. Confirm the `hello@energynigeria.com` and `farms@energynigeria.com` addresses and the domain.
+The only open item marked in the HTML is the phone number and street address (search for `TODO` in `farms.html` and `partner.html`). Confirm the `hello@energynigeria.com` and `farms@energynigeria.com` addresses and the domain.
