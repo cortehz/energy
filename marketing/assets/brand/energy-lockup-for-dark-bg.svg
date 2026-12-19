@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" width="360" height="90" fill="none">
+  <title>Energy lockup — for dark backgrounds</title>
+  <g transform="translate(0,13)">
+    <path d="M14 38 A18 18 0 0 1 50 38 Z" fill="#d4a24a"></path>
+    <line x1="9" y1="46" x2="55" y2="46" stroke="#8a7a4a" stroke-width="3" stroke-linecap="round"></line>
+    <line x1="20" y1="53" x2="44" y2="53" stroke="#5c5232" stroke-width="3" stroke-linecap="round"></line>
+  </g>
+  <text x="74" y="59" font-family="Spectral, Georgia, &#39;Times New Roman&#39;, serif" font-size="48" font-weight="400" letter-spacing="-0.5" fill="#eae6dc">Energy</text>
+</svg>
