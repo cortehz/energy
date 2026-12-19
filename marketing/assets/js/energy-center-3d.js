@@ -27,23 +27,23 @@ if (!host) {
 function init() {
   fallback.remove();
   const C = {
-    grass: 0xb9cc9a,
-    verge: 0x7fa05a,
-    road: 0x4d5560,
-    plaza: 0xd9d4ca,
-    stripe: 0xf2f2f2,
-    building: 0xf4f1ea,
-    glass: 0x9fb7c9,
-    trim: 0x2a2f3a,
+    grass: 0x34321f,
+    verge: 0x7d8045,
+    road: 0x2e2a20,
+    plaza: 0x5c5232,
+    stripe: 0xcfc6ad,
+    building: 0xe6e0d2,
+    glass: 0x8aa0a8,
+    trim: 0x16140f,
     arena: 0xc2703d,
-    water: 0x5aa9d6,
-    wall: 0xe9e3d8,
+    water: 0x6f9fb0,
+    wall: 0xcfc6ad,
     court: 0x1e2b4f,
   };
 
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0xdfe6dc);
-  scene.fog = new THREE.Fog(0xdfe6dc, 260, 520);
+  scene.background = new THREE.Color(0x1d1b15);
+  scene.fog = new THREE.Fog(0x1d1b15, 240, 520);
 
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -73,8 +73,8 @@ function init() {
   controls.autoRotateSpeed = 0.5;
 
   // ---- Light ----
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a9a7a, 1.1));
-  const sun = new THREE.DirectionalLight(0xfff1dc, 2.2);
+  scene.add(new THREE.HemisphereLight(0xfff4e0, 0x3a3520, 1.0));
+  const sun = new THREE.DirectionalLight(0xffd9a0, 2.6);
   sun.position.set(-90, 160, 80);
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
@@ -103,7 +103,7 @@ function init() {
     body.castShadow = true;
     body.receiveShadow = true;
     g.add(body);
-    const cap = new THREE.Mesh(new THREE.BoxGeometry(w + 0.8, 0.8, d + 0.8), mat(opts.cap || 0xe2ddd3));
+    const cap = new THREE.Mesh(new THREE.BoxGeometry(w + 0.8, 0.8, d + 0.8), mat(opts.cap || 0xd6cfbf));
     cap.position.y = h + 0.4;
     cap.castShadow = true;
     g.add(cap);
@@ -152,7 +152,7 @@ function init() {
     const g = new THREE.Group();
     const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.25 * s, 0.35 * s, 3 * s, 6), mat(0x6b5236));
     trunk.position.y = 1.5 * s;
-    const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(2.2 * s, 0), mat(0x5f8a45, { flatShading: true }));
+    const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(2.2 * s, 0), mat(0x6b6e36, { flatShading: true }));
     crown.position.y = 4.2 * s;
     crown.castShadow = true;
     trunk.castShadow = true;
@@ -182,7 +182,7 @@ function init() {
   ground.rotation.x = -Math.PI / 2;
   ground.receiveShadow = true;
   scene.add(ground);
-  flat(-98, 98, -70, 66, 0xc9d8ac, 0.02); // site pad
+  flat(-98, 98, -70, 66, 0x4a4a2c, 0.02); // site pad
 
   // Boundary wall with a gap at the entrance
   const wallM = mat(C.wall);
@@ -227,11 +227,11 @@ function init() {
   const pool = new THREE.Mesh(new THREE.BoxGeometry(11, 0.4, 24), mat(C.water, { roughness: 0.15, metalness: 0.2 }));
   pool.position.set(-84, 0.25, -50);
   scene.add(pool);
-  flat(-92, -76, -64, -36, 0xe9e3d8, 0.06); // pool deck
+  flat(-92, -76, -64, -36, 0xcfc6ad, 0.06); // pool deck
   pool.position.y = 0.3;
   block(-74, -32, -66, -46, 12); // athletes' housing
   block(-88, -73, -28, -11, 6); // office
-  block(-72, -40, -28, -11, 10, C.building, { cap: 0xd8d2c6 }); // academy gym
+  block(-72, -40, -28, -11, 10, C.building, { cap: 0xcfc6ad }); // academy gym
   parking(-90, -40, -9, -1.5, 'x');
 
   // ---- Parking north of the cross road ----

@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none">
-  <title>Energy Sports — ball &amp; hoop mark (Play)</title>
-  <circle cx="32" cy="15" r="8.5" stroke="#c2703d" stroke-width="2.4"></circle>
-  <path d="M23.5 15 H40.5 M32 6.5 C 28 10 28 20 32 23.5 M32 6.5 C 36 10 36 20 32 23.5" stroke="#c2703d" stroke-width="1.6" stroke-linecap="round"></path>
-  <path d="M16 31 H48" stroke="#c2703d" stroke-width="2.4" stroke-linecap="round"></path>
-  <path d="M19 31 L24 53 H40 L45 31 Z" fill="#d99a52"></path>
-  <path d="M24 31 L28 53 M32 31 V53 M40 31 L36 53 M21 40 H43" stroke="#c2703d" stroke-width="1.6" stroke-linecap="round"></path>
+  <title>Energy — horizon sun mark, Sports (clay)</title>
+  <path d="M14 38 A18 18 0 0 1 50 38 Z" fill="#b06a3a"></path>
+  <line x1="9" y1="46" x2="55" y2="46" stroke="#8a7a4a" stroke-width="3" stroke-linecap="round"></line>
+  <line x1="20" y1="53" x2="44" y2="53" stroke="#5c5232" stroke-width="3" stroke-linecap="round"></line>
 </svg>

@@ -4,58 +4,119 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Energy Farms · Energy Nigeria Limited</title>
-    <meta name="description" content="Energy Farms: livestock, cashew, ginger and canine breeding. The agricultural business Energy Nigeria Limited grew from.">
+    <meta name="description" content="Energy Farms: livestock, cashew, ginger and canine breeding. Productive agriculture, farmed responsibly and built for Nigerian markets and export.">
     <meta property="og:title" content="Energy Farms · Energy Nigeria Limited">
-    <meta property="og:description" content="Energy Farms: livestock, cashew, ginger and canine breeding. The agricultural business Energy Nigeria Limited grew from.">
+    <meta property="og:description" content="Energy Farms: livestock, cashew, ginger and canine breeding. Productive agriculture, farmed responsibly and built for Nigerian markets and export.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1e2b4f">
+    <meta name="theme-color" content="#16140f">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Spectral:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/site.css">
   </head>
-  <body data-page="farms">
-    <div id="site-header"></div>
+  <body data-page="farms" data-division="Farms" data-accent="olive">
+    <div id="site-nav"></div>
     <main>
 
-    <header class="page-hero">
+    <header class="farm-hero">
+      <img class="herd" src="assets/farms/hero.svg" alt="Cattle grazing at the edge of a cashew orchard as the sun sets behind the hills">
+      <img class="branch" src="assets/farms/branch.svg" alt="">
       <div class="wrap">
-        <img class="mark" src="assets/brand/energy-mark.svg" alt="">
-        <span class="eyebrow">Energy Farms</span>
-        <h1>Where Energy <span class="serif">began.</span></h1>
-        <p class="lead">Farming is the root of the company. Energy Farms raises livestock and grows high-value crops, and gives the group a steady, working base.</p>
+        <a class="back-link" href="index.html">← Energy Nigeria Limited</a>
+        <h1 class="display">Farming for the <span class="accent-word" style="color:var(--ochre)">long</span> harvest.</h1>
       </div>
     </header>
 
-    <section>
-      <div class="wrap">
-        <div class="section-head"><span class="eyebrow">What we grow and raise</span><h2>Four lines, <span class="serif">one standard.</span></h2></div>
-        <div class="grid-4"><div class="card"><h3>Livestock</h3><p class="muted">Cattle, small ruminants and poultry raised on managed pasture and feed, supplying local markets.</p></div><div class="card"><h3>Cashew and nuts</h3><p class="muted">Cashew orchards and tree-nut cultivation, graded for local and export buyers.</p></div><div class="card"><h3>Ginger</h3><p class="muted">Ginger grown, cleaned and dried for spice and food-ingredient markets.</p></div><div class="card"><h3>Canine breeding</h3><p class="muted">Health-tested working, guard and companion dogs, raised and socialised with care.</p></div></div>
-        <!-- TODO: replace with real farm photos, hectares, herd sizes and output once supplied. -->
-      </div>
-    </section>
-
-    <section class="band-sand">
-      <div class="wrap">
-        <div class="section-head"><span class="eyebrow">How we farm</span><h2>Grown well. <span class="serif">Processed close.</span></h2></div>
-        <ol class="steps">
-          <li><h3>Responsible husbandry</h3><p class="muted mt-1">Animal welfare, soil health and water are managed for the long term, not the next season.</p></li>
-          <li><h3>Value added near the source</h3><p class="muted mt-1">Grading, drying and packing close to the farm keeps more value in Nigeria.</p></li>
-          <li><h3>Reliable supply</h3><p class="muted mt-1">Steady supply to local buyers, with traceability from field to sale.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="band-dark">
-      <div class="wrap grid-2">
-        <div>
-          <span class="eyebrow">Partner with us</span>
-          <h2 class="mt-1">Build the next chapter <span class="serif">with us.</span></h2>
+    <div class="panels-wrap"><div class="wrap">
+      <div class="panels">
+        <div class="panel-lead">
+          <p>Productive agriculture across livestock and high-value crops — farmed responsibly, processed with care, and built for both Nigerian markets and export.</p>
+          <a class="btn btn-ink" href="#grow">See what we grow</a>
         </div>
-        <div>
-          <p class="lead">We are speaking with a small number of partners about our Abuja projects. Ask for the project pack and we will be in touch personally.</p>
-          <div class="btn-row"><a class="btn btn-primary" href="partner.html">Request the project pack</a><a class="btn btn-light" href="partner.html#contact">Contact us</a></div>
+        <nav class="panel-links" aria-label="Our four lines"><a href="#livestock" data-line="0"><span>Livestock</span><span aria-hidden="true">↓</span></a><a href="#cashew" data-line="1"><span>Cashew &amp; Nuts</span><span aria-hidden="true">↓</span></a><a href="#ginger" data-line="2"><span>Ginger</span><span aria-hidden="true">↓</span></a><a href="#canine" data-line="3"><span>Canine Breeding</span><span aria-hidden="true">↓</span></a></nav>
+      </div>
+    </div></div>
+
+    <section class="s s-bone" id="overview">
+      <div class="wrap">
+        <h2 style="font-weight:400;font-size:20px;line-height:1.4;color:var(--olive-deep)">From soil and stock to finished goods.</h2>
+        <p class="mt-2" style="font-family:var(--font-display);font-weight:300;font-size:clamp(30px,4.3vw,60px);line-height:1.17;letter-spacing:-0.02em;text-wrap:pretty">Energy Farms operates integrated agricultural ventures — raising livestock, cultivating tree and root crops, and breeding working and companion dogs. <span style="color:var(--quiet-on-bone)">We invest in the full chain, from the land itself through processing, so that more value stays close to where it is grown.</span></p>
+        <p class="push-right" style="margin-top:40px;max-width:560px;font-size:17px;line-height:1.7;color:var(--text-on-bone)">Each line is run by people who know it intimately, held to standards we are willing to put our name behind — for the families we feed and the partners we supply.</p>
+        <div class="stats-line">
+          <div><div class="stat-n">1968</div><div class="stat-l">The year Energy was founded in Nigeria</div></div>
+          <div><div class="stat-n">Four</div><div class="stat-l">Lines, held to one standard</div></div>
+          <div><div class="stat-n">Two</div><div class="stat-l">Markets served: Nigerian and export</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="s" id="grow">
+      <div class="wrap">
+        <h2 class="h2" style="margin-bottom:52px">Four lines, one standard.</h2>
+        <div class="lines">
+          <figure class="lines-pic"><img src="assets/farms/livestock.jpg" alt="Two white horned cattle wading at a river edge in Minna, Nigeria" data-credit="Cattle grazing by the river, Minna · Photo: Pexels" class=on aria-hidden="false" loading="eager"><img src="assets/farms/cashew.jpg" alt="Two ripe cashew fruits with their nuts hanging from a branch" data-credit="Cashew apples and nuts · Photo: Pexels" aria-hidden="true" loading="lazy"><img src="assets/farms/ginger.jpg" alt="A pile of fresh ginger roots" data-credit="Fresh ginger roots · Photo: Pexels" aria-hidden="true" loading="lazy"><img src="assets/farms/canine.jpg" alt="German Shepherd sitting alert in a harvested field" data-credit="German Shepherd in a harvested field · Photo: Pexels" aria-hidden="true" loading="lazy"><figcaption><span>Cattle grazing by the river, Minna · Photo: Pexels</span></figcaption></figure>
+          <div class="lines-list">
+            <div class="line on" id="livestock">
+              <h3><button type="button" data-line="0" aria-expanded="true" aria-controls="line-0"><span><span class="n">01</span>Livestock</span><span class="pm" aria-hidden="true">−</span></button></h3>
+              <div class="fold" id="line-0"><div><p>Cattle, small ruminants and poultry raised on managed pasture and feed — supplying meat and protein to local markets with welfare and traceability built in.</p><div class="tags"><span class="tag">Cattle</span><span class="tag">Small ruminants</span><span class="tag">Poultry</span></div></div></div>
+            </div>
+            <div class="line" id="cashew">
+              <h3><button type="button" data-line="1" aria-expanded="false" aria-controls="line-1"><span><span class="n">02</span>Cashew &amp; Nuts</span><span class="pm" aria-hidden="true">+</span></button></h3>
+              <div class="fold" id="line-1"><div><p>Cashew orchards and tree-nut cultivation, with processing that turns raw harvest into graded, export-ready kernels — one of Nigeria's strongest agricultural exports.</p><div class="tags"><span class="tag">Orchards</span><span class="tag">Grading</span><span class="tag">Export kernels</span></div></div></div>
+            </div>
+            <div class="line" id="ginger">
+              <h3><button type="button" data-line="2" aria-expanded="false" aria-controls="line-2"><span><span class="n">03</span>Ginger</span><span class="pm" aria-hidden="true">+</span></button></h3>
+              <div class="fold" id="line-2"><div><p>High-grade ginger grown, cleaned and dried for spice and food-ingredient markets — a crop where Nigerian origin commands real demand worldwide.</p><div class="tags"><span class="tag">Grown</span><span class="tag">Cleaned</span><span class="tag">Dried</span></div></div></div>
+            </div>
+            <div class="line" id="canine">
+              <h3><button type="button" data-line="3" aria-expanded="false" aria-controls="line-3"><span><span class="n">04</span>Canine Breeding</span><span class="pm" aria-hidden="true">+</span></button></h3>
+              <div class="fold" id="line-3"><div><p>Ethical breeding of working, guard and companion dogs — health-tested bloodlines, raised and socialised with care for security, farm and family roles.</p><div class="tags"><span class="tag">Working</span><span class="tag">Guard</span><span class="tag">Companion</span></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="s s-bone" id="approach">
+      <div class="wrap">
+        <h2 class="h2-sm" style="text-wrap:balance">Grown well. Processed close. Sold far.</h2>
+        <div class="suns">
+          <div><div class="sun-sky" aria-hidden="true"><i></i></div><div class="sun-text"><h3 class="h3">Responsible husbandry</h3><p>Animal welfare, soil health and water are managed for the long term, not the next season.</p></div></div>
+          <div><div class="sun-sky" aria-hidden="true"><i></i></div><div class="sun-text"><h3 class="h3">Value-added processing</h3><p>We process near the source — grading, drying and packing — so more of the value stays in Nigeria.</p></div></div>
+          <div><div class="sun-sky" aria-hidden="true"><i></i></div><div class="sun-text"><h3 class="h3">Markets &amp; export</h3><p>Reliable supply to local buyers and export partners, with traceability from field to shipment.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="s s-raised">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom:40px">
+          <div><span class="label">Part of Energy Nigeria Limited</span><h2 class="h2-sm">The land that started it all.</h2></div>
+          <p class="body-quiet">Farming carried Energy for decades. Now the same land and standards support what the group builds next.</p>
+        </div>
+        <div class="cols-3">
+          <a class="project" href="real-estate.html" style="--d:#d4a24a"><div class="project-body"><div class="mark-row"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none"><path d="M14 38 A18 18 0 0 1 50 38 Z" fill="#d4a24a"/><line x1="9" y1="46" x2="55" y2="46" stroke="#8a7a4a" stroke-width="3" stroke-linecap="round"/><line x1="20" y1="53" x2="44" y2="53" stroke="#5c5232" stroke-width="3" stroke-linecap="round"/></svg><span class="status">Division 01</span></div><h3>Energy Real Estate</h3><p class="body-quiet">Rental communities and residences in Abuja.</p><span class="text-link">Visit →</span></div></a>
+          <a class="project" href="sports.html" style="--d:#b06a3a"><div class="project-body"><div class="mark-row"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none"><path d="M14 38 A18 18 0 0 1 50 38 Z" fill="#b06a3a"/><line x1="9" y1="46" x2="55" y2="46" stroke="#8a7a4a" stroke-width="3" stroke-linecap="round"/><line x1="20" y1="53" x2="44" y2="53" stroke="#5c5232" stroke-width="3" stroke-linecap="round"/></svg><span class="status">Division 03</span></div><h3>Energy Sports</h3><p class="body-quiet">Courts, an academy and an arena.</p><span class="text-link">Visit →</span></div></a>
+          <a class="project" href="index.html#projects" style="--d:#9a9a5a"><div class="project-body"><div class="mark-row"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none"><path d="M14 38 A18 18 0 0 1 50 38 Z" fill="#d4a24a"/><line x1="9" y1="46" x2="55" y2="46" stroke="#8a7a4a" stroke-width="3" stroke-linecap="round"/><line x1="20" y1="53" x2="44" y2="53" stroke="#5c5232" stroke-width="3" stroke-linecap="round"/></svg><span class="status">Abuja</span></div><h3>Our projects</h3><p class="body-quiet">Hoop Village, Energy Center and High Level.</p><span class="text-link">See projects →</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta s-accent has-furrows" id="contact">
+      <img class="furrows" src="assets/farms/furrows.svg" alt="">
+      <div class="wrap">
+        <h2>Let's grow<br>something together.</h2>
+        <div class="split">
+          <div>
+            <p class="intro" style="font-size:22px">Looking to source produce, supply inputs, or invest in Nigerian agriculture? We'd like to talk.</p>
+            <a class="btn btn-ink" href="mailto:farms@energynigeria.com">Contact Energy Farms</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Email</dt><dd>farms@energynigeria.com</dd></div>
+            <!-- TODO: phone number and operations address (handoff open items). -->
+            <div><dt>Operations</dt><dd>Nigeria</dd></div>
+          </dl>
         </div>
       </div>
     </section>

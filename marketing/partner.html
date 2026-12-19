@@ -8,64 +8,53 @@
     <meta property="og:title" content="Partner with Energy Nigeria Limited">
     <meta property="og:description" content="Request the Energy project pack or get in touch with Energy Nigeria Limited in Abuja.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1e2b4f">
+    <meta name="theme-color" content="#16140f">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Spectral:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/site.css">
   </head>
   <body data-page="partner">
-    <div id="site-header"></div>
+    <div id="site-nav"></div>
     <main>
 
     <header class="page-hero">
       <div class="wrap">
-        <span class="eyebrow">Partner with us</span>
-        <h1>Let's build <span class="serif">something that lasts.</span></h1>
-        <p class="lead">We share full project details, including designs, budgets and company documents, privately with partners. Tell us a little about yourself and we will be in touch.</p>
+        <a class="back-link" href="index.html">← Energy Nigeria Limited</a>
+        <div class="kicker"><span class="label">Invest · Partner · Build</span></div>
+        <h1 class="display">Let's build something that <span class="accent-word">lasts.</span></h1>
+        <div class="page-hero-foot"><p class="intro">We share full project details, including designs, budgets and company documents, privately with partners. Tell us a little about yourself and we will be in touch.</p></div>
       </div>
     </header>
-
-    <section>
-      <div class="wrap grid-2" style="align-items:start">
+    <section class="s s-raised">
+      <div class="wrap split">
         <div>
-          <span class="eyebrow">Request the project pack</span>
-          <form class="form mt-2" id="pack-form">
+          <span class="label">Request the project pack</span>
+          <form class="form mt-3" id="pack-form">
             <label>Full name<input name="name" required autocomplete="name"></label>
             <label>Email<input name="email" type="email" required autocomplete="email"></label>
             <label>Organisation (optional)<input name="org" autocomplete="organization"></label>
-            <label>I'm interested in
-              <select name="interest">
-                <option>Hoop Village</option><option>Energy Center</option><option>High Level</option><option>Energy Farms</option><option>All projects</option>
-              </select>
-            </label>
+            <label>Interested in<select name="interest"><option>Hoop Village</option><option>Energy Center</option><option>High Level</option><option>Energy Farms</option><option>All projects</option></select></label>
             <label>Message (optional)<textarea name="message"></textarea></label>
-            <button class="btn btn-primary" type="submit">Send request</button>
-            <p class="muted small">This opens your email app with the details filled in.</p>
+            <button class="btn btn-accent" type="submit">Send request</button>
+            <p class="body-quiet" id="form-done" hidden>Your email app should open with the details filled in. If it doesn't, write to hello@energynigeria.com.</p>
           </form>
         </div>
         <div id="contact">
-          <span class="eyebrow">Contact</span>
-          <dl class="facts mt-2">
-            <div><dt>Email</dt><dd><a href="mailto:hello@energynigeria.com">hello@energynigeria.com</a></dd></div>
+          <span class="label">Contact</span>
+          <dl class="facts mt-3">
+            <div><dt>Email</dt><dd>hello@energynigeria.com</dd></div>
+            <div><dt>Farms</dt><dd>farms@energynigeria.com</dd></div>
             <div><dt>Headquarters</dt><dd>Abuja, Nigeria</dd></div>
-            <!-- TODO: add phone number and street address once confirmed. -->
+            <!-- TODO: phone number and street address. -->
           </dl>
-          <div class="notice mt-3">This website describes planned projects. It is not an offer to sell or invest. Any investment is made only under a signed agreement, after due diligence.</div>
+          <p class="notice mt-3">This website describes planned projects. It is not an offer to sell or invest. Any investment is made only under a signed agreement, after due diligence.</p>
         </div>
       </div>
     </section>
     </main>
     <div id="site-footer"></div>
     <script src="assets/js/site.js"></script>
-    <script>
-      document.getElementById('pack-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var f = e.target;
-        var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\nOrganisation: ' + f.org.value + '\nInterested in: ' + f.interest.value + '\n\n' + f.message.value;
-        window.location.href = 'mailto:hello@energynigeria.com?subject=' + encodeURIComponent('Project pack request: ' + f.interest.value) + '&body=' + encodeURIComponent(body);
-      });
-    </script>
   </body>
 </html>

@@ -8,58 +8,54 @@
     <meta property="og:title" content="High Level · Energy Real Estate">
     <meta property="og:description" content="High Level: a planned premium residence by Energy Real Estate in Asokoro, Abuja.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1e2b4f">
+    <meta name="theme-color" content="#16140f">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Spectral:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/site.css">
   </head>
-  <body data-page="projects">
-    <div id="site-header"></div>
+  <body data-page="projects" data-division="Real Estate">
+    <div id="site-nav"></div>
     <main>
 
     <header class="page-hero">
       <div class="wrap">
-        <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="status planned">Planned · concept stage</span><span class="chip">Energy Real Estate</span><span class="chip">Asokoro, Abuja</span></div>
-        <h1>High Level</h1>
-        <p class="lead">A premium residence in Asokoro: modern lines, open light, a pool and a court of its own.</p>
+        <a class="back-link" href="index.html#projects">← All projects</a>
+        <div class="kicker"><span class="label">Planned</span><span class="rule"></span><span class="label label-quiet">Energy Real Estate</span><span class="rule"></span><span class="label label-quiet">Asokoro, Abuja</span></div>
+        <h1 class="display">High <span class="accent-word">Level</span></h1>
+        <div class="page-hero-foot"><p class="intro">A premium residence in Asokoro: modern lines, open light, a pool and a court of its own.</p></div>
       </div>
+      <div class="hero-media" data-film><video autoplay muted loop playsinline preload="auto" poster="assets/media/villa-reference-poster.jpg" aria-label="Walkthrough of a modern white home with a pool and a private basketball court">
+        <source src="assets/media/villa-reference.mp4" type="video/mp4">
+      </video><span class="media-note">What the idea looks like</span></div>
     </header>
-
-    <section>
-      <div class="wrap grid-2">
-        <div style="max-width:380px;justify-self:center;width:100%">
-          <div class="video-card">
-            <video autoplay muted loop playsinline preload="metadata" poster="assets/media/villa-reference-poster.jpg" aria-label="Walkthrough of a modern white home with a pool and a private basketball court">
-              <source src="assets/media/villa-reference.mp4" type="video/mp4">
-            </video>
-            <div class="media-label"><span class="tag">What the idea looks like</span></div>
-          </div>
-        </div>
+    <section class="s s-bone">
+      <div class="wrap split">
+        <div><span class="label">Design direction</span><h2 class="h2-sm mt-2">Modern, bright and private.</h2></div>
         <div>
-          <span class="eyebrow">Design direction</span>
-          <h2 class="mt-1">Modern, bright <span class="serif">and private.</span></h2>
-          <p class="lead mt-2">The look we are aiming for: white facades, deep overhangs, warm lighting, a pool terrace and a private court, set in landscaped grounds.</p>
+          <p class="statement" style="font-size:clamp(22px,2.2vw,30px);line-height:1.45">White facades, deep overhangs, warm lighting, a pool terrace and a private court, set in landscaped grounds.</p>
           <dl class="facts mt-3">
             <div><dt>Type</dt><dd>Premium residence</dd></div>
             <div><dt>Location</dt><dd>Asokoro, Abuja</dd></div>
             <div><dt>Status</dt><dd>Concept design</dd></div>
           </dl>
-          <!-- TODO: confirm scope (one home or several units; rent or sale) and add concept renders. -->
+          <!-- TODO: confirm scope (one home or several units; rent or sale) and add renders. -->
         </div>
       </div>
     </section>
-
-    <section class="band-dark">
-      <div class="wrap grid-2">
-        <div>
-          <span class="eyebrow">Partner with us</span>
-          <h2 class="mt-1">Build the next chapter <span class="serif">with us.</span></h2>
-        </div>
-        <div>
-          <p class="lead">We are speaking with a small number of partners about our Abuja projects. Ask for the project pack and we will be in touch personally.</p>
-          <div class="btn-row"><a class="btn btn-primary" href="partner.html">Request the project pack</a><a class="btn btn-light" href="partner.html#contact">Contact us</a></div>
+    <section class="cta s-accent">
+      <div class="wrap">
+        <h2>Let's build<br>something that lasts.</h2>
+        <div class="split">
+          <div>
+            <p class="intro">We are speaking with a small number of partners about our Abuja projects. Ask for the project pack and we will be in touch personally.</p>
+            <a class="btn btn-ink" href="partner.html">Request the project pack</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Email</dt><dd>hello@energynigeria.com</dd></div>
+            <div><dt>Headquarters</dt><dd>Abuja, Nigeria</dd></div>
+          </dl>
         </div>
       </div>
     </section>
