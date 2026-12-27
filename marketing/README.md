@@ -20,9 +20,9 @@ A static site with no build step, on the Claude Design system "Direction 03 Char
 - `assets/js/energy-center-3d.js`: the Energy Center 3D massing model (three.js, vendored in `assets/vendor/three`, MIT licence). The layout follows the founders' hand sketch and is not to scale.
 - `assets/brand/`: the horizon-sun mark (group in ochre, Farms in olive, Sports in clay) and lock-ups for dark and light backgrounds.
 - `assets/farms/`: Farms hero art, swaying branch and furrows (from the Claude Design handoff), and four line photos from Pexels (check the licence and replace with Energy's own photos when possible).
-- `assets/media/villa-reference.mp4`: royalty-free reference footage, used once, as the full-screen home hero, captioned "What the idea looks like".
+- `assets/media/estate-day.mp4`, `estate-night.mp4`, `residence.mp4`: concept flyovers (home hero, Hoop Village, High Level), captioned "What the idea looks like". Silent, re-encoded at 960px.
 - `assets/media/energy-center-model.jpg`: a still of the 3D model.
-- `assets/media/high-level-01..03.jpg`: stills from the reference footage, used on the High Level page.
+- `assets/media/energy-center-render.jpg`, `energy-farms-render.jpg`: aerial renders of the Energy Center campus and the farm site.
 
 ## Before sharing outside the team
 
